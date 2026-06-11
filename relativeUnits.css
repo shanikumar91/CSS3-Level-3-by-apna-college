@@ -1,0 +1,50 @@
+/* 1. Relative Units -> Percentage(%) */
+h1{    background-color: blueviolet;
+    border: 2px solid black;
+    width: 33%;
+}
+/* #outer{
+    width:200px;
+    height: 200px;
+    background-color: blanchedalmond;
+    border: 2px solid black;
+    margin: 40px;
+}
+#inner{
+    width:45%;
+    height: 40%;
+    background-color: blanchedalmond;
+    border: 2px solid black;
+    margin: 30%;
+} */
+
+/* 2. Relative Units -> em  */
+#outer{
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+    background-color: cyan;
+    font-size: 20px;
+}
+#inner{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: violet;
+    font-size: 2em;  /*Parent font size multiple 2 times */
+    padding: 1em; /*ye current font size ke hisaab se padding lega */
+}
+button{
+    font-size: 50px;
+    border-radius: 15px;
+    border: 5px solid green;
+    padding-left: 1em;
+    padding-right: 1em;
+}
+/* 3. Relative Units rem(root em) */
+section{
+    font-size: 15px;
+}
+div{
+    font-size: 2rem;
+}

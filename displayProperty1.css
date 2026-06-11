@@ -1,0 +1,27 @@
+/* Display Property
+display : inline;
+display : block; */
+/* h2{
+    display: inline;
+    background-color: aqua;
+}
+span{
+    display: block;
+    background-color: aquamarine;
+} */
+ span{
+    background-color: red;
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 20px;
+    margin: 20px;
+ }
+ div{
+    background-color: red;
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    padding: 20px;
+    margin: 20px;
+ }
